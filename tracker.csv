@@ -1,0 +1,4 @@
+ID,Empresa,Puesto,Link,Fecha publicación,Fecha postulación,Estado,Próximo paso,Fecha de seguimiento,Match,Modalidad,Ubicación,Idioma,Contrato,Huso horario,Salario de la oferta
+1,Empresa Ejemplo SA,Data Analyst SSr,https://www.linkedin.com/jobs/view/0000000000/,2026-12-01,2026-12-03,Postulada,"Solicitud sencilla. Pretensión enviada. SQL: 3 años. Seguimiento día 7.",2026-12-10,Alto,Híbrido,Buenos Aires,Español,Relación de dependencia,GMT-3,
+2,Consultora Demo,BI Analyst,https://boards.greenhouse.io/demo/jobs/0000,2026-12-02,,Descartado,"Formulario con verificación Cloudflare.",,Medio,Remoto,LATAM,Inglés,Contractor,EST,USD 2.500
+3,Fintech Ficticia,Reporting Analyst,https://jobs.lever.co/ficticia/0000,2026-12-04,,Lista para aprobar,"Pide declarar conflictos de interés: esperando respuesta.",,Alto,Remoto,Argentina,Inglés,Contractor,GMT-3,
