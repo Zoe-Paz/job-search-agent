@@ -40,4 +40,20 @@ horas por día a postularme a revisar solo lo que necesita una decisión mía.
 ## ATENCIÓN ACA: Seguridad y privacidad
 
 - No subas a ningún repo tu versión completada del prompt: tiene tu teléfono, mail, pretensión y datos personales. Guardala en privado.
-- El
+- El agente **no** ingresa contraseñas ni códigos, **no** contacta a nadie sin tu OK y **no** borra mails definitivamente.
+- Revisá el Tracker cada tanto: sos responsable de lo que se envía en tu nombre.
+- Respetá los términos de uso de cada plataforma.
+
+---
+
+### English summary
+Prompt templates and a tracker for using an AI assistant as a **job-search agent**:
+it finds openings, tailors your CV, applies (LinkedIn Easy Apply, Greenhouse, Lever…)
+and logs everything in a spreadsheet, with strict safety rules (no passwords, no
+fabricated experience, no messages without your approval). Templates are in Spanish;
+replace each `{FIELD}` with your own data.
+
+---
+
+Hecho por **Zoé Paz** · [LinkedIn](https://www.linkedin.com/in/zoe-paz) · [zoepaz.dev](https://zoepaz.dev)
+Si te sirvió, dejá una estrella al repo y contame cómo te fue.
