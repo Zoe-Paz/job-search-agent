@@ -1,4 +1,4 @@
-# Agente de búsqueda laboral con IA 🤖💼
+# Agente de búsqueda laboral con IA 
 
 Prompt y plantillas para usar un asistente de IA (Claude, ChatGPT u otro con navegador)
 como **agente de búsqueda laboral**: encuentra avisos, adapta tu CV, se postula por vos
@@ -37,17 +37,13 @@ horas por día a postularme a revisar solo lo que necesita una decisión mía.
 - **Descartar** formularios con CAPTCHA/Cloudflare o que piden datos que no querés dar, y anotar el motivo.
 - **Todo queda en el Tracker**, incluido qué se respondió en cada formulario.
 
-## 🔒 Seguridad y privacidad
+## ATENCIÓN ACA: Seguridad y privacidad
 
 - No subas a ningún repo tu versión completada del prompt: tiene tu teléfono, mail, pretensión y datos personales. Guardala en privado.
 - El agente **no** ingresa contraseñas ni códigos, **no** contacta a nadie sin tu OK y **no** borra mails definitivamente.
 - Revisá el Tracker cada tanto: sos responsable de lo que se envía en tu nombre.
 - Respetá los términos de uso de cada plataforma.
 
-## Resultados (mi caso)
-
-En 2 días: ~45 postulaciones con CV adaptado y registro completo, y unas 11–13 horas
-de trabajo manual ahorradas (estimación propia).
 
 ---
 
