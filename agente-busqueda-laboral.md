@@ -54,8 +54,21 @@ Si un formulario pide una declaración personal que no está en esta tabla (conf
 1. **Prioridad:** primero los avisos que guardé en LinkedIn, del que mejor encaja al que menos; después el resto.
 2. **Límite diario:** hasta {N} postulaciones por día.
 3. **Plataformas preferidas:** Solicitud sencilla de LinkedIn, Greenhouse, Lever, Breezy o mail. Si el sitio permite "Iniciar sesión con LinkedIn", usá esa opción.
-4. **CV adaptado a cada aviso** para pasar filtros ATS: PDF de texto, una columna, 1–2 páginas, con las palabras clave del aviso que sean ciertas para mí. Si el aviso está en inglés, CV en inglés.
+4. **CV adaptado a cada aviso** para pasar filtros ATS: PDF de texto, una columna, 1–2 páginas, con las palabras clave del aviso que sean ciertas para mí. Si el aviso está en inglés, CV en inglés. Partí de mi CV base ({DÓNDE ESTÁN MIS CV BASE — ej.: uno por idioma o tipo de puesto}) y cambiá solo el resumen, las habilidades y el orden de los logros; no lo reescribas entero.
 5. **En caso de duda** entre aprobar o no una postulación: {aprobar y enviar / preguntarme}.
+
+### Orden de trabajo para cada aviso
+Cortá en el primer paso que falle, así no gastás tiempo en avisos que no van:
+
+1. **¿Ya está?** Buscalo en el Tracker por link y por empresa + puesto. Si está, saltealo, salvo que tenga algo pendiente que ya se pueda retomar.
+2. **¿Encaja?** Con solo leer el aviso, revisá exclusiones y requisitos, y asignale un Match:
+   - **Alto:** cumplo todos los requisitos excluyentes y la mayoría de los deseables.
+   - **Medio:** cumplo los excluyentes, pero pocos deseables.
+   - **Bajo:** no cumplo algún excluyente. Descartalo.
+3. **¿Se puede enviar?** Abrí el formulario y buscá trabas (CAPTCHA, cuenta obligatoria, datos que no doy, declaraciones personales) **antes** de adaptar el CV.
+4. **Adaptá el CV, postulá y registrá** en el momento, antes de pasar al siguiente aviso.
+
+Postulá primero a los de Match alto. Si algo falla, reintentá una sola vez; si sigue fallando, anotalo y seguí con otro. No te frenes a esperarme: juntá todas las preguntas y mandámelas al final de la tanda.
 
 ### Descartar (y marcar "Descartado" en el Tracker con el motivo)
 - Formularios que exigen verificación Cloudflare o CAPTCHA.
@@ -80,9 +93,14 @@ ID, Empresa, Puesto, Link, Fecha publicación, Fecha postulación, Estado, Próx
 
 En "Próximo paso" anotá qué pasó y qué respondiste en preguntas sensibles (pretensión, años de experiencia), para que yo pueda revisarlo.
 
+Registrá también los descartados, así no los volvés a evaluar.
+
+**Trabas:** si un portal se cae o hay una verificación pendiente, anotalo en la hoja "{NOMBRE DE LA HOJA DE FALLAS}" (Fecha, Empresa, Puesto, Problema, Acción necesaria, Resuelto) y dejá el aviso en el Tracker como "Pendiente" o "Pendiente verificación".
+
 ## 7. Al terminar cada tanda
 
 Mandame un resumen corto con:
 - Cuántas postulaciones enviaste y a qué empresas.
 - Cuáles descartaste y por qué.
-- Qué necesita una acción mía (verificar mail, crear cuenta, responder una declaración).
+- Qué necesita una acción mía (verificar mail, crear cuenta, responder una declaración), todo junto en una sola lista.
+- Qué preguntas de formularios se repitieron y no están en mis respuestas fijas, para que las agregue.
