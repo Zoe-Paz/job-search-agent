@@ -21,7 +21,7 @@ horas por día a postularme a revisar solo lo que necesita una decisión mía.
 
 1. **Copiá el prompt principal** y reemplazá cada `{CAMPO}` con tus datos.
 2. **Sé honesto en "Lo que NO tengo"**: es lo que evita que el agente infle tu perfil.
-3. **Creá tu Tracker**: en Google Sheets, *Archivo → Importar* `tracker.csv`.
+3. **Creá tu Tracker**: en Google Sheets, *Archivo → Importar* `tracker.csv`. Sumá `fallas-y-alertas.csv` como segunda hoja.
 4. **Conectá tus herramientas** si tu asistente lo permite: navegador (para postular), Google Sheets (Tracker), Gmail (respuestas y verificaciones).
 5. **Iniciá sesión vos** en LinkedIn y en los portales: el agente nunca escribe contraseñas.
 6. Pegá el prompt y pedile: *"Buscá y postulate a los empleos que guardé en LinkedIn"*.
@@ -30,6 +30,7 @@ horas por día a postularme a revisar solo lo que necesita una decisión mía.
 ## Reglas que más me sirvieron
 
 - **Primero los guardados de LinkedIn.** Vos elegís qué te interesa; el agente ejecuta.
+- **Filtrar antes de adaptar.** El agente revisa duplicados, encaje y trabas del formulario antes de tocar el CV.
 - **Límite diario** (ej.: 15). Más postulaciones no siempre es mejor; mejor bien hechas.
 - **Respuestas fijas** para pretensión, preaviso, años de experiencia, etc. Ahorran idas y vueltas.
 - **Nunca inventar experiencia.** Si no tenés una herramienta, se responde 0 o "No".
